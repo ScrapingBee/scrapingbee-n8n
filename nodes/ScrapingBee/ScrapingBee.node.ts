@@ -1278,15 +1278,19 @@ export class ScrapingBee implements INodeType {
 						],
 						default: '',
 					},
-					// NOT WORKING IN API
-					// {
-					// 	displayName: 'Fulfillment Type',
-					// 	name: 'fulfillmentType',
-					// 	type: 'options',
-					// 	description: 'Fulfillment type filter',
-					// 	options: [{ name: 'In Store', value: 'in_store' }],
-					// 	default: '',
-					// },
+					{
+						displayName: 'Fulfillment Type',
+						name: 'fulfillmentType',
+						type: 'options',
+						description:
+							'Fulfillment type filter. In Store requires Store ID, Delivery requires Delivery Zip.',
+						options: [
+							{ name: 'Default', value: '' },
+							{ name: 'Delivery', value: 'delivery' },
+							{ name: 'In Store', value: 'in_store' },
+						],
+						default: '',
+					},
 					{
 						displayName: 'Light Request',
 						name: 'lightRequest',
